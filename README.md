@@ -3,7 +3,7 @@
 書籍『Dockerコマンド100本ノック』で使う題材アプリケーション taskboard のソースコードです。
 
 ```bash
-git clone https://github.com/takezou975/docker-knock-100.git ~/docker100
+git clone https://github.com/takezou675/docker-knock-100.git ~/docker100
 cd ~/docker100/taskboard
 ```
 
